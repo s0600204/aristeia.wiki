@@ -47,7 +47,7 @@ The mod is tentatively split into three, 500-year spans:
   - Kushite Nubians
   - Mycenaean Greeks
   - New Empire Assyrians
-  - New Kingdom Egyptians
+  - [[New Kingdom Egyptians|egypt-overview]] - playable, some problems
   - Philistinian Sea People
   - Phoenician Canaanites
   - Tartessian Iberians
